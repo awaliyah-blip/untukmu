@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Untuk Ayang — Abdul Mujib ♡</title>
+<style>
+:root{--bg:#0b1220;--panel:#151e2e;--gold:#d8b887;--cream:#f5e6cf;--muted:#a9b3c4}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 50% 0%,#243149,var(--bg) 65%);color:var(--cream);font-family:Georgia,'Times New Roman',serif;min-height:100vh;overflow-x:hidden}
+.star{position:fixed;width:2px;height:2px;background:#f6d8a8;border-radius:50%;opacity:.6;animation:twinkle 3s infinite alternate;pointer-events:none}
+@keyframes twinkle{to{opacity:1;transform:scale(1.7)}}@keyframes rise{to{transform:translateY(-110vh) rotate(20deg);opacity:0}}
+.wrap{min-height:100vh;display:flex;justify-content:center;align-items:center;padding:30px 15px}
+.card{width:min(850px,100%);text-align:center;padding:clamp(24px,5vw,54px);border:1px solid #d8b88744;border-radius:28px;background:linear-gradient(145deg,#111a29ee,#101827ee);box-shadow:0 24px 90px #0008;position:relative}
+.kicker{text-transform:uppercase;letter-spacing:4px;color:var(--gold);font:12px Arial}
+h1{font-size:clamp(40px,9vw,76px);font-weight:normal;margin:18px 0 5px;color:var(--gold);font-style:italic}
+.name{font-size:clamp(27px,5vw,40px);margin:8px 0}.age{font-size:clamp(68px,16vw,120px);color:#e8cba4;margin:5px;line-height:1}
+.sub{font:14px Arial;letter-spacing:1px;color:var(--muted);line-height:1.7}
+.gift-area{margin:36px auto 12px;min-height:200px;display:flex;justify-content:center;align-items:center}
+.gift{position:relative;width:190px;height:140px;cursor:pointer;transition:.3s;filter:drop-shadow(0 15px 20px #0006)}
+.gift:hover{transform:translateY(-5px)}
+.box{position:absolute;bottom:0;width:190px;height:110px;background:linear-gradient(140deg,#27354b,#111a29);border:1px solid #b9976c;border-radius:5px}
+.lid{position:absolute;top:18px;left:-8px;width:206px;height:42px;background:linear-gradient(140deg,#36445b,#1b2638);border:1px solid #d8b887;border-radius:6px;transition:transform .8s;transform-origin:left bottom;z-index:2}
+.ribbon{position:absolute;left:79px;top:18px;width:32px;height:132px;background:linear-gradient(90deg,#b58b5b,#e5c59b,#b58b5b);z-index:3}
+.bow{position:absolute;top:-15px;left:60px;z-index:4;color:#e5c59b;font-size:60px;transition:transform .8s}
+.gift.open .lid{transform:translate(-20px,-75px) rotate(-20deg)}.gift.open .bow{transform:translateY(-65px) rotate(25deg);opacity:0}
+.gift.open .ribbon{opacity:.25}
+button{cursor:pointer;color:#f5e6cf;background:#172337;border:1px solid #d8b887;border-radius:40px;padding:13px 22px;font-size:15px;transition:.2s;margin:10px}
+button:hover{background:#263751;transform:translateY(-2px)}
+.letter{display:none;text-align:left;margin:25px auto 0;max-width:680px;background:linear-gradient(135deg,#f4e5cf,#e5c9a4);color:#273043;border-radius:15px;padding:clamp(22px,5vw,38px);font-size:17px;line-height:1.95;box-shadow:0 12px 35px #0005;animation:fade .8s}
+.letter.show{display:block}@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}
+.sign{text-align:center;font-style:italic;font-size:24px;margin-top:25px;color:#314158}
+.music{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px;color:var(--muted);font:13px Arial}
+.foot{font:12px Arial;color:#8491a6;margin-top:25px}
+.float{position:fixed;bottom:-30px;pointer-events:none;animation:rise linear forwards;color:#d8b887}
+</style></head><body>
+<div class="wrap"><main class="card">
+<div class="kicker">A little page made just for you</div>
+<h1>Happy Birthday</h1><div class="name">Abdul Mujib · my Ayang ♡</div>
+<div class="age">24</div><div class="sub">Dua puluh empat tahun kamu hadir di dunia,<br>dan entah bagaimana, kamu juga hadir menjadi bagian indah dalam hidupku.</div>
+<div class="gift-area"><div class="gift" id="gift" onclick="openGift()" role="button" aria-label="Buka kado">
+<div class="box"></div><div class="ribbon"></div><div class="lid"></div><div class="bow">∞</div>
+</div></div>
+<p class="sub" id="hint">Ada kado kecil buat ayang — klik kotaknya ya ✨</p>
+<button id="open" onclick="openGift()">🎁 Buka kadonya</button>
+<div class="letter" id="letter">
+<p><strong>Selamat ulang tahun yang ke-24, Ayangku, Abdul Mujib. 🤍</strong></p>
+<p>Hari ini adalah hari spesial, hari ketika seseorang yang begitu berarti bagiku bertambah usia. Aku mungkin nggak selalu pandai merangkai kata, nggak selalu bisa menunjukkan rasa sayang dengan sempurna, tapi hari ini aku ingin kamu tahu betapa berharganya kamu. Terima kasih sudah menjadi kamu. Terima kasih atas cerita, tawa, perhatian, kesabaran, dan hal-hal sederhana yang mungkin kamu anggap biasa, tapi begitu berarti buat aku.</p>
+<p>Di usia 24 ini, aku berdoa semoga Allah selalu menjaga ayang di mana pun ayang berada. Semoga ayang diberi kesehatan, umur yang berkah, hati yang tenang, rezeki yang luas dan halal, langkah yang dimudahkan, serta segala urusan yang perlahan menemukan jalan terbaiknya. Semoga setiap usaha ayang membuahkan hasil yang membanggakan, setiap lelah diganti dengan kebahagiaan, dan setiap doa yang ayang simpan diam-diam dikabulkan pada waktu yang paling indah. Semoga ayang selalu dikelilingi orang-orang baik, dijauhkan dari hal-hal yang menyakitkan, dan tetap punya alasan untuk tersenyum bahkan di hari yang berat.</p>
+<p>Aku juga punya doa untuk hubungan kita. Semoga hubungan ini selalu Allah jaga, semoga kita nggak cuma saling mencintai saat semuanya mudah, tapi juga belajar saling memahami ketika keadaan nggak sesuai harapan. Semoga kita semakin dewasa dalam menghadapi masalah, lebih lembut saat berbicara, lebih sabar saat berbeda pendapat, lebih jujur dalam menyampaikan perasaan, dan nggak gampang menyerah satu sama lain. Semoga rasa sayang kita nggak hanya besar, tapi juga sehat—dipenuhi rasa hormat, kepercayaan, ketulusan, dan usaha dari kita berdua.</p>
+<p>Kalau memang Allah mengizinkan, semoga langkah kita semakin dekat menuju masa depan yang kita impikan. Semoga semua yang sedang kita perjuangkan hari ini menjadi cerita yang kelak kita syukuri bersama. Semoga kita bisa menjadi tempat pulang yang menenangkan, bukan sumber luka; menjadi teman bertumbuh, bukan saling membatasi. Aku nggak meminta perjalanan kita selalu sempurna, aku hanya berharap kita terus memilih untuk saling menjaga, saling belajar, dan saling menggenggam ketika dunia terasa berat.</p>
+<p>Ayang, jangan lupa bahagia dan jangan terlalu keras sama diri sendiri, ya. Kamu juga berhak istirahat, berhak dirayakan, berhak disayang dengan tulus. Aku bangga sama kamu, dengan segala proses yang sudah kamu lewati dan semua hal yang masih sedang kamu usahakan. Semoga tahun ini membawa banyak kejutan baik untukmu.</p>
+<p><strong>Selamat ulang tahun, Ayang. Semoga 24 menjadi awal dari banyak hal indah. Terima kasih sudah hadir. Aku sayang kamu. 🤍</strong></p>
+<div class="sign">With love, always ♡</div>
+</div>
+<div class="music"><span>♫ Lagu untuk menemani momen ini:</span><button onclick="toggleMusic()" id="musicBtn">▶ Putar musik</button></div>
+<div class="sub">Disarankan: “Until I Found You” — Stephen Sanchez (buka di pemutar musik pilihanmu)</div>
+<div class="foot">Made with love · untuk Abdul Mujib ♡</div>
+</main></div>
+<script>
+function openGift(){document.getElementById('gift').classList.add('open');document.getElementById('letter').classList.add('show');document.getElementById('hint').textContent='Kadonya terbuka. Semoga senyum ayang ikut terbuka juga 🤍';document.getElementById('open').textContent='💝 Kado sudah terbuka';document.getElementById('open').disabled=true;document.getElementById('letter').scrollIntoView({behavior:'smooth',block:'start'});}
+function toggleMusic(){window.open('https://www.youtube.com/results?search_query=Until+I+Found+You+Stephen+Sanchez','_blank');}
+for(let i=0;i<85;i++){let s=document.createElement('div');s.className='star';s.style.left=Math.random()*100+'vw';s.style.top=Math.random()*100+'vh';s.style.animationDelay=Math.random()*3+'s';document.body.appendChild(s)}
+setInterval(()=>{let f=document.createElement('div');f.className='float';f.textContent=['♡','✦','✨','♥'][Math.floor(Math.random()*4)];f.style.left=Math.random()*100+'vw';f.style.fontSize=(14+Math.random()*22)+'px';f.style.animationDuration=(6+Math.random()*5)+'s';document.body.appendChild(f);setTimeout(()=>f.remove(),11000)},900);
+</script></body></html>
